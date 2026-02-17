@@ -1,8 +1,12 @@
 {
-  "name": "exclusiva-pratas",
+  "name": "love-pratas-jewelry",
   "private": true,
   "version": "0.1.0",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leonardobasiliozion-source/love-pratas-jewelry-85e9d022.git"
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
