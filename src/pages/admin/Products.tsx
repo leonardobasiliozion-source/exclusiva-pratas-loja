@@ -133,7 +133,7 @@ export const Products: React.FC = () => {
       setImageFiles(prev => [...prev, ...filesArray]);
       
       // Criar previews
-      const newPreviews = filesArray.map(file => URL.createObjectURL(file));
+      const newPreviews = filesArray.map(file => URL.createObjectURL(file as Blob));
       setPreviewUrls(prev => [...prev, ...newPreviews]);
     }
   };
